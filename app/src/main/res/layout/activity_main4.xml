@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="#E8F5E9"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity4">
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="53dp"
+        android:layout_gravity="center"
+        android:layout_margin="30dp"
+        android:text="IOS DEVELOPMENT"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="344dp"
+        tools:layout_editor_absoluteY="328dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:rowCount="3"
+        android:columnCount="2"
+        android:layout_margin="10dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="200dp"
+            android:layout_height="195dp"
+            app:cardCornerRadius="100dp"
+            android:layout_row="0"
+            android:layout_column="0" >
+            <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/img_5"
+                 />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="200dp"
+            android:layout_height="195dp"
+            app:cardCornerRadius="100dp"
+            android:layout_row="0"
+            android:layout_column="1" >
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="186dp"
+                android:layout_height="wrap_content"
+                android:src="@drawable/img_6" />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="200dp"
+            android:layout_height="195dp"
+            app:cardCornerRadius="100dp"
+            android:layout_row="1"
+            android:layout_column="0" >
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/img_7"
+                />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="200dp"
+            android:layout_height="195dp"
+            app:cardCornerRadius="100dp"
+            android:layout_row="1"
+            android:layout_column="1" >
+
+            <ImageView
+                android:id="@+id/imageView4"
+                android:layout_width="181dp"
+                android:layout_height="wrap_content"
+                android:layout_row="1"
+                android:layout_column="1"
+                android:src="@drawable/img_8" />
+
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="200dp"
+            android:layout_height="195dp"
+            app:cardCornerRadius="100dp"
+            android:layout_row="2"
+            android:layout_column="0" >
+            <ImageView
+                android:id="@+id/imageView5"
+                android:layout_width="196dp"
+                android:layout_height="186dp"
+                android:layout_row="2"
+                android:layout_column="1"
+                android:src="@drawable/img_10" />
+
+        </androidx.cardview.widget.CardView>
+
+
+
+
+    </GridLayout>
+
+</LinearLayout>
